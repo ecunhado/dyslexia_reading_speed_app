@@ -1,12 +1,12 @@
 {
-    "name": "dyslexia_reading_speed_app",
-    "short_name": "dyslexia_reading_speed_app",
+    "name": "Reading Speed · Clínica de Dislexia",
+    "short_name": "Reading Speed",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#FBEFE6",
+    "theme_color": "#FBEFE6",
+    "description": "Reading speed in words per minute, for dyslexia assessments at Clínica de Dislexia Dra. Paula Teles.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
